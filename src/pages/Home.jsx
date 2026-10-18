@@ -14,7 +14,7 @@ function Home() {
             try {
                 const popularMovies = await getPopularMovies()
                 setMovies(popularMovies)
-            } catch (error) {
+            } catch (err) {
                 console.log(err)
                 setError("Failed to load movies...")
             }
